@@ -20,7 +20,7 @@ Vérification du contenu du fichier de configuration.
 
 * **Commande :** `cat Dockerfile`
 
-> **Le contenu du Dockerfile affiché dans le terminal.** 
+> **Le contenu du Dockerfile affiché dans le terminal.**
 > ![Contenu du Dockerfile](dockerfile.png)
 
 ---
